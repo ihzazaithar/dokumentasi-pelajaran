@@ -1,0 +1,7 @@
+Menjalankan Mkdocs
+
+cd my-Docs
+
+. Scripts/activate
+
+mkdocs serve

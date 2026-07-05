@@ -1,1 +1,1 @@
-# Dokumentasi Pelajara
+# Dokumentasi Pelajaran

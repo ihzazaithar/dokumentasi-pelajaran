@@ -1,0 +1,17 @@
+site_name: My Sweet Docs
+nav:
+  - Home: index.md
+  - Networking:
+    - Pengenalan: Networking/introduction.md
+    - VLAN: Networking/vlan.md
+  - Pemrograman:
+    - Golang: 
+      - Pengenalan: Pemrograman/Golang/introduction.md
+      - Variable : Pemrograman/Golang/variable.md
+      - Tipe Data: Pemrograman/Golang/tipe-data.md
+      - Pengkondisian: Pemrograman/Golang/pengkondisian.md
+      - Pengulangan: Pemrograman/Golang/perulangan.md
+    # - Python:
+    #   - Pengenalan: Pemrograman/Python/introduction.md
+  - About: about.md
+theme: readthedocs
